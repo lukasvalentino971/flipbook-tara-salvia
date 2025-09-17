@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fc1de2866b4497893e0a72adad17b681",
+    "content-hash": "93fca9158cac37ef3572b52474779830",
     "packages": [
         {
             "name": "brick/math",
@@ -505,6 +505,59 @@
                 }
             ],
             "time": "2023-10-06T06:47:41+00:00"
+        },
+        {
+            "name": "fpdf/fpdf",
+            "version": "1.86.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/coreydoughty/Fpdf.git",
+                "reference": "d2a0cbd9e4b5557b9c6c29ddc8eb2b36d8761e00"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/coreydoughty/Fpdf/zipball/d2a0cbd9e4b5557b9c6c29ddc8eb2b36d8761e00",
+                "reference": "d2a0cbd9e4b5557b9c6c29ddc8eb2b36d8761e00",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.6.0"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "aliases": {
+                        "FPDF": "Fpdf\\Fpdf"
+                    }
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Fpdf\\": "src/Fpdf"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Corey Doughty",
+                    "email": "corey@doughty.ca"
+                }
+            ],
+            "description": "FPDF Composer Wrapper",
+            "homepage": "https://github.com/coreydoughty/Fpdf",
+            "keywords": [
+                "fpdf",
+                "pdf",
+                "wrapper"
+            ],
+            "support": {
+                "issues": "https://github.com/coreydoughty/Fpdf/issues",
+                "source": "https://github.com/coreydoughty/Fpdf/tree/1.86.0"
+            },
+            "time": "2023-07-04T16:41:45+00:00"
         },
         {
             "name": "fruitcake/php-cors",
@@ -5831,6 +5884,51 @@
             "time": "2022-03-08T17:03:00+00:00"
         },
         {
+            "name": "wai/flipbook",
+            "version": "1.0.15",
+            "source": {
+                "type": "git",
+                "url": "https://bitbucket.org/weanswerit/flipbook.git",
+                "reference": "4e18f2833621cb93b922f406d9812be8b9f96bdc"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://bitbucket.org/weanswerit/flipbook/get/4e18f2833621cb93b922f406d9812be8b9f96bdc.zip",
+                "reference": "4e18f2833621cb93b922f406d9812be8b9f96bdc",
+                "shasum": ""
+            },
+            "require": {
+                "fpdf/fpdf": "^1.86",
+                "php": ">=7.1"
+            },
+            "require-dev": {
+                "orchestra/testbench": "9.0"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Wai\\FlipBook\\FlipBookServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Wai\\FlipBook\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "A package for displaying PDFs in a flipbook style",
+            "homepage": "https://bitbucket.org/weanswerit/flipbook",
+            "support": {
+                "source": "https://bitbucket.org/weanswerit/flipbook/src/4e18f2833621cb93b922f406d9812be8b9f96bdc/?at=1.0.15"
+            },
+            "time": "2024-11-13T09:44:56+00:00"
+        },
+        {
             "name": "webmozart/assert",
             "version": "1.11.0",
             "source": {
@@ -8404,12 +8502,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": [],
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.2"
     },
-    "platform-dev": {},
+    "platform-dev": [],
     "plugin-api-version": "2.6.0"
 }

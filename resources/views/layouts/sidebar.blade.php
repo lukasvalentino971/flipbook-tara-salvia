@@ -63,6 +63,22 @@
                     </div>
                 </li> <!-- end Dashboard Menu -->
 
+                <li class="nav-item">
+                    <a href="#sidebarFlipbook" class="nav-link" data-bs-toggle="collapse" role="button" aria-expanded="false" aria-controls="sidebarFlipbook">
+                        <i class="ri-book-3-line"></i> <span>Flipbook</span>
+                    </a>
+                    <div class="collapse menu-dropdown" id="sidebarFlipbook">
+                        <ul class="nav nav-sm flex-column">
+                            <li class="nav-item">
+                                <a href="{{ route('flipbooks.index') }}" class="nav-link">Daftar Flipbook</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="{{ route('flipbooks.create') }}" class="nav-link">Buat Baru</a>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+
 
                 <li class="nav-item">
                     <a class="nav-link menu-link" href="#sidebarApps" data-bs-toggle="collapse" role="button" aria-expanded="false" aria-controls="sidebarApps">

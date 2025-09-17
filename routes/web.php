@@ -1,7 +1,8 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\FlipbookController;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -22,5 +23,13 @@ Route::get('/', [App\Http\Controllers\HomeController::class, 'root'])->name('roo
 //Update User Details
 Route::post('/update-profile/{id}', [App\Http\Controllers\HomeController::class, 'updateProfile'])->name('updateProfile');
 Route::post('/update-password/{id}', [App\Http\Controllers\HomeController::class, 'updatePassword'])->name('updatePassword');
+
+// Rute untuk admin (upload, lihat daftar, hapus) TETAP SAMA
+Route::middleware(['auth'])->group(function () {
+    Route::resource('flipbooks', FlipbookController::class)->except(['edit', 'update', 'show']);
+});
+
+// Route publik untuk melihat flipbook TETAP SAMA
+Route::get('/flipbook/view/{hash}', [FlipbookController::class, 'publicView'])->name('flipbook.public.view');
 
 Route::get('{any}', [App\Http\Controllers\HomeController::class, 'index'])->name('index');
